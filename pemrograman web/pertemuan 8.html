@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Survei Pengguna Toko Online</title>
+</head>
+<body>
+  <h2>Form Survei Pengguna</h2>
+  <form action="proses_survei.php" method="POST">
+    
+    <label for="nama">Nama:</label><br>
+    <input type="text" id="nama" name="nama" required><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <p>Metode Pembayaran Favorit:</p>
+    <input type="radio" id="transfer" name="pembayaran" value="Transfer Bank" required>
+    <label for="transfer">Transfer Bank</label><br>
+    <input type="radio" id="ewallet" name="pembayaran" value="E-Wallet">
+    <label for="ewallet">E-Wallet</label><br>
+    <input type="radio" id="cod" name="pembayaran" value="COD">
+    <label for="cod">COD (Bayar di Tempat)</label><br><br>
+
+    <p>Kategori Produk Favorit:</p>
+    <input type="checkbox" id="elektronik" name="kategori[]" value="Elektronik">
+    <label for="elektronik">Elektronik</label><br>
+    <input type="checkbox" id="fashion" name="kategori[]" value="Fashion">
+    <label for="fashion">Fashion</label><br>
+    <input type="checkbox" id="kecantikan" name="kategori[]" value="Kecantikan">
+    <label for="kecantikan">Kecantikan</label><br>
+    <input type="checkbox" id="makanan" name="kategori[]" value="Makanan">
+    <label for="makanan">Makanan & Minuman</label><br><br>
+
+    <label for="komentar">Komentar:</label><br>
+    <textarea id="komentar" name="komentar" rows="4" cols="40" placeholder="Tulis komentar Anda di sini..."></textarea><br><br>
+
+    <button type="submit">Kirim Survei</button>
+  </form>
+</body>
+</html>
